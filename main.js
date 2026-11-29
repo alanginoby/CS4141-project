@@ -3,7 +3,7 @@ const europeBtn = document.querySelector(".euro-btn");
 const flightBtn = document.querySelector(".flight-btn");
 const flightBtn2 = document.querySelector(".plane-btn");
 const aboutBtn = document.querySelector(".about-btn");
-const packBtn = document.querySelector(".case-btn");
+const packageBtn = document.querySelector(".case-btn");
 const hotelBtn = document.querySelector(".bed-btn");
 const destiBtn = document.querySelector(".desti-btn");
 
@@ -20,7 +20,7 @@ flightBtn.addEventListener("click", () => {
 });
 
 aboutBtn.addEventListener("click", () => {
-    window.location.href = "about.html";
+    window.location.href = "contact.html";
 });
 
 if (flightBtn2 != null) {
@@ -29,9 +29,9 @@ if (flightBtn2 != null) {
     });
 }
 
-if(packBtn != null){
-    packBtn.addEventListener("click", () => {
-        window.location.href = "packages.html";
+if(packageBtn != null){
+    packageBtn.addEventListener("click", () => {
+        window.location.href = "package.html";
     });
 }
 
