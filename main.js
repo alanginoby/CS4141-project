@@ -31,7 +31,7 @@ if (flightBtn2 != null) {
 
 if(packageBtn != null){
     packageBtn.addEventListener("click", () => {
-        window.location.href = "package.html";
+        window.location.href = "packages.html";
     });
 }
 
