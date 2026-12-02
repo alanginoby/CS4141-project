@@ -1,0 +1,116 @@
+HTML/CSS Project 
+Travel Guide Website – Group Plan
+CS4012 HTML/CSS Project
+Our Idea
+We decided to do the Travel Guide Website because all of us like travelling and it gives us lots of room for images, video and audio. The plan is to cover 4 continents with 2 countries each, so there's enough content for everyone without the site getting too big.
+Home Page Inspiration
+
+
+
+Continents and Countries
+* Europe – Spain, France
+* Asia – Japan, United Arab Emirates
+* Africa – Egypt, South Africa
+* South America – Peru, Brazil
+That's 4 continents and 8 countries in total. For each country we'll show at least 2 places or cities, so roughly 16 places on the Destinations page.
+Places we're thinking of (can change):
+* Spain – Barcelona, Granada
+* France – Paris, Nice
+* Japan – Tokyo, Kyoto
+* UAE – Dubai, Abu Dhabi
+* Egypt – Giza, Luxor
+* South Africa – Cape Town, Kruger
+* Peru – Machu Picchu, Lima
+* Brazil – Rio de Janeiro, Iguazu
+Who's Doing What
+* Mahiya  – Destinations page 
+* Ryan -  About Us & Hotels page
+* Nicole – Packages page
+* Alan – Flights & Home page
+
+
+Pages
+1. Home (index.html) – welcome banner, a few nice pictures, links to everything
+2. Destinations (destinations.html) – continents split into sections, 2 countries each, 2+ places per country with pics and short descriptions, short video and audio.
+3. Packages (packages.html) – two travel packages for each country and prices.
+4. Flights (flights.html) – Tickets and video about what we are selling, and audio of explanation of what we are.
+5. About Us (about.html) – Description about our website, Contact info section, FAQs, short video and audio.
+6. Hotels (hotel.html) – Prices of hotels. 
+Look and Feel
+* Colour scheme: 
+o Teal-to-dark-green gradient as the main brand colour, chosen to match the jungle/river hero image
+o Mid-green pill buttons, with a darker teal and a soft glow for the active page
+o Bright yellow accent saved for things that need attention: prices, class badges, Book Now buttons and the About/Contact headings
+o White text throughout for contrast on the dark backgrounds
+Colour Pallet
+
+Layout of each page
+Home page ideas
+* big background pic + big title "TRAVEL GUIDE"
+* short welcome line underneath
+* "we will help you to..." with little icon boxes 
+o find destinations / book flights / pack your packages / hotels
+Destinations
+* each country gets a box/card
+* quick facts on top ? capital | currency | language | best time to go 
+o same 4 for every country so they're easy to compare
+* 2 pics per country (famous places) + 1 line about each
+* buttons at top to filter by continent + an "All" button
+* video + audio go here too (covers media part of brief)
+* which countries?? Spain, France, … [fill in the rest]
+Flights
+* cards not a table ? easier to read, looks better
+* show: flight no., from ? to, airport codes (DXB, HND etc), times, how many changes, price
+* airport codes BIG like a boarding pass
+* little yellow badge for economy / business
+* "Book Now" button (doesn't actually book, just for looks)
+
+About Us
+* who we are + contact info side by side
+* enquiry form ? name, surname, message
+* video + audio for "feeling stuck?" help
+
+* Packages page
+* under Destinations in the nav, keeps nav to 4 buttons
+* heading + short intro ? "don't know where to start? we've got you!" + email/phone to book
+* short promo video at top ? "One world. Endless adventures."
+* split by continent, each w/ a heading + 1 line intro
+* 2 countries each ? big collage pic w/ country name on top
+* click a country ? goes to its own page for package details
+Hotels page
+* big heading "Take a peek at our Hotels!"
+* hotel cards, 2 across ? room pic on left, beds/toilets/rating on right
+* price + Book now at bottom, both yellow like flights page
+* jungle background behind cards ? matches home page
+* idea: add hotel name + country? filter by price?
+
+Folder Setup
+* index.html, destinations.html, packages.html, flights.html, about.html, hotel.html
+* css ? style.css
+* images ? all the photos
+* media ? audio + video
+* js ? script.js (if we do JavaScript)
+Things We Need to Include (from the brief)
+* 4+ linked pages ?
+* External CSS ?
+* Headings, lists, a table (packages), a form (flights)
+* At least one image, one audio and one video
+* Relative paths for our own files
+* Semantic tags – header, nav, main, section, footer
+* Alt text on every image, readable colours, proper link names
+* Has to work on laptop, tablet and phone
+* Folders: css, images, media
+* Comments in the code
+* Everything shared on GitHub
+Links We're Using
+* https://www.w3schools.com/html/
+* https://docs.github.com/en/get-started
+* https://fonts.google.com/
+* Travel websites - 184+ Best Travel Web Design Ideas 2026 | 99designs
+* Cheap Holidays 2026/2027 from €109 | loveholidays
+
+Contributions:
+Mahiya Soni, 26432374, 25%
+Alan Ginoby, 26452901, 25%
+Nicole Bourke, 26452111, 25%
+Ryan Pobby Paul, 26446715, 25%
